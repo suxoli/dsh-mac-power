@@ -1,0 +1,50 @@
+{
+  "name": "dsh-mac-power",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Control display sleep, system sleep and lid-closed behavior of a Mac from the DSH Session header.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "bin",
+    "locale/*.json",
+    "icon.svg",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "macos",
+    "pmset",
+    "sleep",
+    "lid",
+    "power-management"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/contract.test.mjs && node test/host.test.mjs",
+    "check": "node --check index.js && node --check client.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,25 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Syntax and shell checks
+        run: |
+          node --check index.js
+          node --check client.js
+          bash -n bin/macpower bin/install.sh bin/install-user-agent.sh bin/lidwatch.sh
+      - name: Compile the shade helper
+        run: clang -O2 -framework Cocoa -o /tmp/dsh-shade bin/shade.m
+      - name: Unit tests
+        run: |
+          node test/contract.test.mjs
+          node test/host.test.mjs

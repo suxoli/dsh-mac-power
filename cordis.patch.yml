@@ -1,0 +1,5 @@
+# dsh-mac-power bundle patch: one row. The Host half serves the power routes,
+# the Client half draws the Session-header capsule and control panel.
+- insert:
+    - id: dsh-mac-power
+      name: 'dsh-mac-power'

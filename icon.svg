@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Power and sleep">
+  <defs>
+    <linearGradient id="dsh-mp-g" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#4d6bfe"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#dsh-mp-g)"/>
+  <rect x="15" y="19" width="34" height="22" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.95" stroke-width="2.6"/>
+  <path d="M12 46h40" fill="none" stroke="#ffffff" stroke-opacity="0.95" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M29 46h6" fill="none" stroke="#ffffff" stroke-opacity="0.95" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M32 24v7" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M36.5 26.2a7 7 0 1 1-9 0" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

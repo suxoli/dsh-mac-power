@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Power & sleep",
+    "description": "Switch this Mac between always-on, everyday and power-saving behavior from the Session header; lid close goes dark without locking. Includes temporary stay-awake, one-step undo and a saved baseline.",
+    "detail": "docs/DETAIL.md"
+  }
+}
