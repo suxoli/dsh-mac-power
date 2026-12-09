@@ -28,6 +28,13 @@ action: install_bundle
 target: /absolute/path/to/dsh-mac-power
 ```
 
+Or install the published npm package (prebuilt, no build approval):
+
+```
+action: install_bundle
+target: dsh-mac-power
+```
+
 Then refresh the DSH page (⌘R). A **Power** capsule appears in the Session header.
 
 The first time you change a setting, the panel offers **Install & authorize**. It installs:
@@ -59,7 +66,7 @@ Raw fallback:
 https://raw.githubusercontent.com/suxoli/dsh-mac-power/main/dsh-plugin-index.json
 ```
 
-The index pins the release commit, so installing from it does not require an npm release. It is also submitted to the community [Open Plugin Market](https://dshopen.org/zh/).
+The index points at the npm release (`dsh-mac-power@1.0.0`), so installing from it needs no build step. It is also submitted to the community [Open Plugin Market](https://dshopen.org/zh/).
 
 ## Presets
 

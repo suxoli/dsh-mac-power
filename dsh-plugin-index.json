@@ -84,9 +84,7 @@
           "version": "1.0.0",
           "publishTimestamp": 1796789854,
           "source": {
-            "type": "git",
-            "url": "https://github.com/suxoli/dsh-mac-power",
-            "commit": "567aa1d21938a6753b1fc9cb873c0c8fddd86e47"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.2"
