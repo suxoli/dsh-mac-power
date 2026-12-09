@@ -43,6 +43,24 @@ bash bin/install-user-agent.sh
 
 This compiles `bin/shade.m`, installs `~/Library/LaunchAgents/com.dsh.macpower.lidwatch.plist`, and starts the watcher. It needs no root.
 
+## DSH plugin market
+
+This repository ships a format-1 plugin index, so it can be browsed and installed from the DSH plugin market without any additional server.
+
+In DSH, enable the experimental custom plugin market if needed (**Plugins → Experimental**), then open **Plugins → Discover → Add index source** and paste:
+
+```text
+https://suxoli.github.io/dsh-mac-power/dsh-plugin-index.json
+```
+
+Raw fallback:
+
+```text
+https://raw.githubusercontent.com/suxoli/dsh-mac-power/main/dsh-plugin-index.json
+```
+
+The index pins the release commit, so installing from it does not require an npm release. It is also submitted to the community [Open Plugin Market](https://dshopen.org/zh/).
+
 ## Presets
 
 | Preset | Display sleep | System sleep | Lid |

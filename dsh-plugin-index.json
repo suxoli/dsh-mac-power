@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "title": {
+    "en": "suxoli's DSH plugins",
+    "zh": "suxoli 的 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins by suxoli for DeepSeek Harness.",
+    "zh": "suxoli 为 DeepSeek Harness 维护的插件。"
+  },
+  "metadata": {
+    "categories": {
+      "system": {
+        "title": {
+          "en": "System",
+          "zh": "系统"
+        }
+      }
+    },
+    "labels": {
+      "macos": {
+        "title": {
+          "en": "macOS",
+          "zh": "macOS"
+        }
+      },
+      "power": {
+        "title": {
+          "en": "Power",
+          "zh": "电源"
+        }
+      },
+      "lid": {
+        "title": {
+          "en": "Lid",
+          "zh": "合盖"
+        }
+      },
+      "remote": {
+        "title": {
+          "en": "Remote",
+          "zh": "远程"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-mac-power",
+      "title": {
+        "en": "Power & sleep",
+        "zh": "电源与睡眠"
+      },
+      "description": {
+        "en": "Control display sleep, system sleep and lid-closed behavior of a Mac from the DSH Session header. Lid close goes dark without locking, and an independent switch keeps the screen visible for remote control.",
+        "zh": "在 DSH 会话标题栏控制 Mac 的熄屏、系统睡眠与合盖行为。合盖熄屏但不锁屏，另有独立开关让远程控制时保持画面可见。"
+      },
+      "icon": "icon.svg",
+      "author": "suxoli",
+      "homepage": "https://github.com/suxoli/dsh-mac-power",
+      "repository": {
+        "url": "https://github.com/suxoli/dsh-mac-power"
+      },
+      "metadata": {
+        "category": "system",
+        "labels": [
+          "macos",
+          "power",
+          "lid",
+          "remote"
+        ],
+        "keywords": [
+          "macos",
+          "pmset",
+          "sleep",
+          "display",
+          "lid",
+          "remote",
+          "power"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796789854,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/suxoli/dsh-mac-power",
+            "commit": "567aa1d21938a6753b1fc9cb873c0c8fddd86e47"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
